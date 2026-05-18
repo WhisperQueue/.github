@@ -1,0 +1,29 @@
+PULL_REQUEST_TEMPLATE.md
+  s_8d2f5bfcece8b3::t_6dcf14d32c85fc 1-18
+SECURITY.md
+  s_8d2f5bfcece8b3::t_03c20ceefa19a0 1-27
+CODE_OF_CONDUCT.md
+  s_8d2f5bfcece8b3::t_646a37908aedb6 1-28
+ISSUE_TEMPLATE/bug_report.yml
+  s_8d2f5bfcece8b3::t_8f9182ece72fdd 1-49
+CONTRIBUTING.md
+  s_8d2f5bfcece8b3::t_e1ad76af24c13e 1-63
+ISSUE_TEMPLATE/feature_request.yml
+  s_8d2f5bfcece8b3::t_d32cc9c8765b1b 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "2cc31d8061bcdb22b142f3888a4361731bfded55",
+  "prompts": {},
+  "sessions": {
+    "s_8d2f5bfcece8b3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "250911a7-c61c-43af-84e2-9d5d2a97dc37",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Angel S. Moreno <angelxmoreno@gmail.com>"
+    }
+  }
+}

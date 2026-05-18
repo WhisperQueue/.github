@@ -1,0 +1,38 @@
+name: Feature Request
+description: Propose a new feature or improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [Discord](https://discord.gg/QK4hMAtm) to discuss the idea before filing if you're unsure.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the use case or limitation you're running into.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What would you like to see added or changed?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any other approaches you thought about?
+  - type: dropdown
+    id: repo
+    attributes:
+      label: Affected repository
+      options:
+        - whisperqueue-api
+        - whisperqueue-ts
+        - whisperqueue-site
+        - Multiple / unsure
+    validations:
+      required: true
